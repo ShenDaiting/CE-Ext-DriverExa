@@ -1,0 +1,8 @@
+[submodule "ce-ext-driver-sdk"]
+	path = ce-ext-driver-sdk
+	url = git@github.com:pjoshua-plus/ce-ext-driver-sdk.git
+	branch = v2.0.0
+[submodule "ce-ext-sdk"]
+	path = ce-ext-sdk
+	url = git@github.com:PJNube/ce-ext-sdk.git
+	branch = v0.2

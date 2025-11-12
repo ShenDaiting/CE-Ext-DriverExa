@@ -1,0 +1,6 @@
+{
+    "name" : "modbus",
+    "version" : "1.0.0",
+    "developer" : "PJ",
+    "description" : "Modbus Driver"
+}
